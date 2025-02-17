@@ -1,0 +1,3 @@
+By default only the clicked section does show up, use the checkboxes in front of the layer name to combine different sections.
+
+Extent and scale of the shown layers are used automatically by the layout, but can be modified using the ![moveItemContent](https://docs.qgis.org/3.34/en/_images/mActionMoveItemContent.png) _Interactivily Edit Map Extent_ tool which does show up once the Map item is selected.
