@@ -1,4 +1,21 @@
-Before getting started you have to put your MySQL database credentials into [databases.json](https://github.com/psigcat/sugartools/blob/main/databases.json). In order to add another database, copy the whole block and separate it with a coma:
+# Config
+
+Before getting started you have to put your MySQL database credentials into a new file called `databases.json`. This file has to be located in the plugin folder which you can reach opening menu _Settings -> User Profiles -> Open active Profile Folder_ and from there entering folder python/plugins/sugar_tools. Copy and paste this code and fill out the credentials for your database:
+
+```json
+{
+    "CT": {
+        "name": "Cova Tabac",
+        "host": "",
+        "port": ,
+        "db": "",
+        "user": "",
+        "passwd": ""
+    }
+}
+```
+
+In order to add another database, copy the whole block and separate it with a coma:
 
 ```json
 {
@@ -12,6 +29,8 @@ Before getting started you have to put your MySQL database credentials into [dat
     }
 }
 ```
+
+# Use
 
 In order to **create sections**, follow these steps:
 
