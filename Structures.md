@@ -1,3 +1,18 @@
+Before getting started you have to put your MySQL database credentials into [databases.json](https://github.com/psigcat/sugartools/blob/main/databases.json). In order to add another database, copy the whole block and separate it with a coma:
+
+```json
+{
+    "CT": {
+        "name": "Cova Tabac",
+        ...
+    },
+    "CG": {
+        "name": "Cova Gran",
+        ...
+    }
+}
+```
+
 In order to **create sections**, follow these steps:
 
 1. Import layout from _Utils -> Import Structures layout_
