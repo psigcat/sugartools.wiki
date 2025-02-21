@@ -48,3 +48,14 @@ Open the layout from _Project -> Layout -> structures_.
 Notes:
 * The following **Map Themes** have been created to group the imported layers: _map, ns, ew_
 * The following **Spatial Bookmarks** have been created to allow fast navigation: _map, ns, ew_
+
+# Change style
+
+In order to change the style of any element and apply this changes to all future elements, you have to overwrite the original styles files inside the plugin:
+
+1. _Layer -> Properties -> Symbology_
+2. Make changes to style
+3. Click button _Style -> Save Style..._
+4. Check _Symbologies + Labels_
+5. Save style _As QGIS QML Style file_
+6. Select original style file and overwrite, for example _plugin_folder/sugar_tools/qml/structures_points_ns.qml_
